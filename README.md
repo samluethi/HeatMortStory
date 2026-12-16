@@ -2,7 +2,7 @@
 This repository contains all relevant scripts to reproduce the analysis of the study on Storylines for Heat-mortality over Western Europe
 
 ### Content:
-- Script for the epidemological analysis in R (see also the [tutorial](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6533172/) by Vicedo-Cabrera et al. (2019)
+- Script for the epidemological analysis in R (see also the [tutorial](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6533172/) by Vicedo-Cabrera et al. (2019))
 - A python class developed to easily analyse the heat-mortality data
 - A python notebook that runs the main calculations and calculates the anomalies.
 - Two notebooks that include the associated visualisation
