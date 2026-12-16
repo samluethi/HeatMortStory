@@ -6,3 +6,5 @@ This repository contains all relevant scripts to reproduce the analysis of the s
 - A python class developed to easily analyse the heat-mortality data
 - A python notebook that runs the main calculations and calculates the anomalies.
 - Two notebooks that include the associated visualisation
+
+- A csv containg the main results
