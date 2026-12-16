@@ -1,1 +1,7 @@
-# HeatMortStory
+# Storylines for month-long heatwaves and associated heat-related mortality impacts over Western Europe
+This repository contains all relevant scripts to reproduce the analysis of the study on Storylines for Heat-mortality over Western Europe
+
+### Content:
+- Script for the epidemological analysis in R (see also the [tutorial](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6533172/) by Vicedo-Cabrera et al. (2019)
+- A python class developed to easily analyse the heat-mortality data
+- Two notebooks that include the main analysis and associated visualisation
